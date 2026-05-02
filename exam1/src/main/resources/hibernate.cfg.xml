@@ -23,7 +23,7 @@
         </property>
 
         <property name="connection.password">
-            root
+            Mohin@4748
         </property>
 
         <property name="connection.driver_class">
